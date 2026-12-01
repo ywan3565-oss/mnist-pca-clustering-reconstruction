@@ -28,4 +28,4 @@ This project investigates how principal component analysis (PCA) supports dimens
 1. Place `digit_n.txt` (3000 rows × 785 columns: label + 784 pixel intensities) in the working directory.
 2. Run the script in R:
    ```r
-   source("R/analysis.R")
+   source("MSML_project.R")
